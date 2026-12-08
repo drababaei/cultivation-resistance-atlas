@@ -1,0 +1,22 @@
+# R and RStudio
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# renv
+renv/library/
+renv/staging/
+
+# Large Data Files (DO NOT UPLOAD)
+data/
+models/
+outputs/tables/*.csv
+outputs/figures/*.png
+*.tar.gz
+*.tsv
+*.rds
+*.txt
+
+# Keep this specific small metadata file if you want
+!data/metadata/sampleMetadata.rds
